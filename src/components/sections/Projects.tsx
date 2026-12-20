@@ -103,6 +103,16 @@ const Projects = () => {
                   Live Demo
                 </a>
               )}
+              {project.store && (
+                <a
+                  href={project.store}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-3 py-2 rounded bg-[#714B67] text-white text-sm font-medium hover:bg-[#5a3c52] transition"
+                >
+                  Odoo Store
+                </a>
+              )}
             </div>
           </div>
         ))}
