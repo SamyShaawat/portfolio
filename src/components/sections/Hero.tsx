@@ -1,7 +1,7 @@
 import styled from "styled-components";
 import { Bio } from "../../data/constants";
 import Typewriter from "typewriter-effect";
-import HeroImg from "../../images/SamyLibrary.png";
+import HeroImg from "../../images/SamyLibrary.webp";
 import HeroBgAnimation from "../HeroBgAnimation/HeroBgAnimation.tsx";
 import Tilt from "react-parallax-tilt";
 import { motion } from "framer-motion";

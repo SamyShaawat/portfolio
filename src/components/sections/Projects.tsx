@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { projects } from "../../data/constants.ts"; // Ensure each project has `category` field
+import LazyImage from "../LazyImage.tsx";
 
 const categories = ["All", ...new Set(projects.map((p) => p.category))];
 
@@ -51,11 +52,20 @@ const Projects = () => {
             key={project.id}
             className="bg-[#111928d4] border border-white/10 shadow-md rounded-2xl p-4 flex flex-col"
           >
-            <img loading="lazy" decoding="async"
-              src={project.image}
-              alt={`${project.title} screenshot`}
-              className="w-full h-48 object-cover object-top rounded-xl mb-4"
-            />
+            <picture>
+              {/* Static frame for visitors who prefer reduced motion */}
+              {project.still && (
+                <source
+                  media="(prefers-reduced-motion: reduce)"
+                  srcSet={project.still}
+                />
+              )}
+              <LazyImage
+                src={project.image}
+                alt={`${project.title} preview`}
+                className="w-full h-48 object-cover object-top rounded-xl mb-4"
+              />
+            </picture>
             <h3 className="text-xl font-semibold text-white mb-2">
               {project.title}
             </h3>
@@ -73,14 +83,16 @@ const Projects = () => {
               ))}
             </div>
             <div className="flex gap-3 mt-auto">
-              <a
-                href={project.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-3 py-2 rounded bg-blue-600 text-white text-sm font-medium hover:bg-blue-700 transition"
-              >
-                GitHub
-              </a>
+              {project.github && (
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-3 py-2 rounded bg-blue-600 text-white text-sm font-medium hover:bg-blue-700 transition"
+                >
+                  GitHub
+                </a>
+              )}
               {project.webapp && (
                 <a
                   href={project.webapp}
