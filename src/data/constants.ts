@@ -184,7 +184,7 @@ export const skills = [
       },
       {
         name: "Kaggle",
-        image: "/img/logos/kaggle2.png",
+        image: "/img/logos/kaggle2.webp",
       },
       // {
       //   name: "Google Colab",
@@ -248,7 +248,7 @@ export const skills = [
 export const experiences = [
   {
     id: 0,
-    img: "/img/logos/ejust.png",
+    img: "/img/logos/ejust.webp",
     role: "Teaching Assistant (Full-time)",
     company: "Egypt-Japan University of Science and Technology - E-JUST",
     date: "Oct 2025 - Present",
@@ -257,7 +257,7 @@ export const experiences = [
   },
   {
     id: 1,
-    img: "/img/logos/gamiviz.jpeg",
+    img: "/img/logos/gamiviz.webp",
     role: "Full Stack Engineer",
     company: "Gamivize",
     date: "Oct 2025 - Aug 2026",
@@ -266,25 +266,25 @@ export const experiences = [
   },
   {
     id: 2,
-    img: "/img/logos/diwan.jpeg",
+    img: "/img/logos/smart-scientific-solutions.webp",
     role: "Odoo Developer",
-    company: "Diwan for Scientific Solutions",
+    company: "Smart Scientific Solutions",
     date: "Aug 2025 - Present",
-    desc: "Developing and customizing Odoo modules for business clients at Diwan for Scientific Solutions, after starting there as an Odoo Developer Intern.",
+    desc: "Building and customizing Odoo modules for clients, mostly in healthcare: clinic and hospital management systems (bookings, insurance, cashier, lab). I also work on HR, payroll and inventory, and review production code.",
     skills: ["Odoo", "Python", "OOP", "XML", "Odoo OWL"],
   },
   {
     id: 3,
-    img: "/img/logos/diwan.jpeg",
+    img: "/img/logos/smart-scientific-solutions.webp",
     role: "Odoo Developer Intern",
-    company: "Diwan for Scientific Solutions",
+    company: "Smart Scientific Solutions",
     date: "Mar 2025 - Jul 2025",
-    desc: "Internship focused on Odoo development at Diwan for Scientific Solutions, which led to a full-time Odoo Developer role.",
+    desc: "Internship focused on Odoo development at Smart Scientific Solutions, which led to my current Odoo Developer role.",
     skills: ["Odoo", "Python", "OOP", "XML", "Odoo OWL"],
   },
   {
     id: 4,
-    img: "/img/logos/route.jpeg",
+    img: "/img/logos/route.webp",
     role: "Backend Developer Trainee",
     company: "Route",
     date: "Oct 2024 - Mar 2025",
@@ -293,7 +293,7 @@ export const experiences = [
   },
   {
     id: 5,
-    img: "/img/logos/itida.jpeg",
+    img: "/img/logos/itida.webp",
     role: "Cyber Security Trainee",
     company: "ITIDA - Information Technology Industry Development Agency",
     date: "Jul 2024 - Aug 2024",
@@ -302,7 +302,7 @@ export const experiences = [
   },
   {
     id: 6,
-    img: "/img/logos/self-emplyed.jpeg",
+    img: "/img/logos/self-emplyed.webp",
     role: "Web Developer",
     company: "Freelancer - Self employed",
     date: "Apr 2024 - Nov 2024",
@@ -311,7 +311,7 @@ export const experiences = [
   },
   {
     id: 7,
-    img: "/img/logos/ejust.png",
+    img: "/img/logos/ejust.webp",
     role: "Teaching Assistant (Part-time)",
     company: "Egypt-Japan University of Science and Technology - E-JUST",
     date: "Apr 2024 - Sep 2025",
@@ -326,7 +326,7 @@ export const experiences = [
 
   {
     id: 8,
-    img: "/img/logos/digital_egypt_pioneers_initiative_depi_logo.jpg",
+    img: "/img/logos/digital_egypt_pioneers_initiative_depi_logo.webp",
     role: "Machine Learning Trainee",
     company: "Digital Egypt Pioneers Initiative - DEPI",
     date: "Apr 2024 - Oct 2024",
@@ -343,7 +343,7 @@ export const experiences = [
   },
   {
     id: 9,
-    img: "/img/logos/NTI.jpg",
+    img: "/img/logos/NTI.webp",
     role: "Frontend Developer Intern",
     company: "NTI - National Telecommunication Institute",
     date: "Oct 2023 - Nov 2023",
@@ -352,7 +352,7 @@ export const experiences = [
   },
   {
     id: 10,
-    img: "/img/logos/ALX.jpg",
+    img: "/img/logos/ALX.webp",
     role: "Machine Learning Intern",
     company:
       "Summer Training at Alexandria University - Under Supervision of Prof. Marwan Torki",
@@ -370,7 +370,7 @@ export const experiences = [
   },
   {
     id: 11,
-    img: "/img/logos/smart_system_logo.jpg",
+    img: "/img/logos/smart_system_logo.webp",
     role: "Software Engineer Intern",
     company: "Smart System - IT Company",
     date: "Jul 2022 - Oct 2022",
@@ -388,7 +388,7 @@ export const experiences = [
 export const education = [
   {
     id: 0,
-    img: "/img/logos/ejust.png",
+    img: "/img/logos/ejust.webp",
     school:
       "Egypt-Japan University of Science and Technology, Alexandria, Egypt",
     date: "Sep 2025 - Present",
@@ -398,7 +398,7 @@ export const education = [
   },
   {
     id: 1,
-    img: "/img/logos/ejust.png",
+    img: "/img/logos/ejust.webp",
     school:
       "Egypt-Japan University of Science and Technology, Alexandria, Egypt",
     date: "Sep 2019 - Feb 2024",
@@ -408,7 +408,7 @@ export const education = [
   },
   {
     id: 2,
-    img: "/img/logos/victory_college-removebg-preview.png",
+    img: "/img/logos/victory_college-removebg-preview.webp",
     school: "Victoria College, Alexandria, Egypt",
     date: "Sep 2005 - Aug 2019",
     grade: " 93.9%",
@@ -432,7 +432,8 @@ export const projects = [
     title: "FlowDesk",
     description:
       "Custom Odoo 19 module built from real client needs. It covers business operations from lead to paid invoice across CRM, Sales, Purchase, Inventory, Accounting, HR, Helpdesk and Fleet.",
-    image: "/img/projects/live/flowdesk.webp",
+    image: "/img/projects/flowdesk.webp",
+    still: "/img/projects/flowdesk-still.webp",
     tags: ["Odoo 19", "Python", "XML", "OOP"],
     github: "https://github.com/SamyShaawat/flowdesk",
     webapp: "",
@@ -444,7 +445,7 @@ export const projects = [
     title: "Hospital Management System",
     description:
       "A custom Odoo module for managing hospital operations, including patient records, appointments, and medical history.",
-    image: "/img/projects/my_hospital.png",
+    image: "/img/projects/my_hospital.webp",
     tags: ["Odoo", "Python", "XML", "OOP"],
     github: "https://github.com/SamyShaawat/my_hospital",
     webapp: "",
@@ -456,7 +457,8 @@ export const projects = [
     title: "CuraLink Dashboard",
     description:
       "A modern, responsive React application that provides a clean and intuitive interface for a healthcare network management system.",
-    image: "/img/projects/live/curalink.webp",
+    image: "/img/projects/curalink.webp",
+    still: "/img/projects/curalink-still.webp",
     tags: ["React JS", "TypeScript", "Dashboard"],
     github: "https://github.com/SamyShaawat/curalink",
     webapp: "https://samyshaawat.github.io/curalink/",
@@ -468,7 +470,8 @@ export const projects = [
     title: "Class Tracker",
     description:
       "A simple and responsive Student List application built with React and TypeScript. Easily manage and display student records with a clean UI and modular code structure.",
-    image: "/img/projects/live/class-tracker.webp",
+    image: "/img/projects/class-tracker.webp",
+    still: "/img/projects/class-tracker-still.webp",
     tags: ["React JS", "TypeScript"],
     github: "https://github.com/SamyShaawat/Class-Tracker",
     webapp: "",
@@ -480,22 +483,24 @@ export const projects = [
     title: "BCME - Marine Electronics Platform",
     description:
       "Platform for BC Marine Electronics Inc., providing GMDSS & NAVCOM services for the maritime industry, as required by ships' classification societies, recognized organizations, and flag states.",
-    image: "/img/projects/live/BCME.webp",
+    image: "/img/projects/bcme.webp",
+    still: "/img/projects/bcme-still.webp",
     tags: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/SamyShaawat/BCME",
+    github: "", // private repo
     webapp: "https://www.img-bcme.com/",
     date: "Mar 2024",
     category: "Company Website",
   },
   {
     id: 6,
-    title: "Nofa Egypt",
+    title: "Nofa Floors",
     description:
-      "Website for Nofa Egypt, a wood flooring company founded in 1950 in Downtown Alexandria that emphasizes the artistry of wood flooring.",
-    image: "/img/projects/Nofa-Egypt.png",
+      "Website for Nofa Floors, a wood flooring company founded in 1950 in Downtown Alexandria that emphasizes the artistry of wood flooring.",
+    image: "/img/projects/nofafloor.webp",
+    still: "/img/projects/nofafloor-still.webp",
     tags: ["JavaScript", "Web Development"],
-    github: "https://github.com/SamyShaawat/Nofa-Egypt",
-    webapp: "https://nofaegypt.rowad.com/",
+    github: "", // private repo
+    webapp: "https://nofafloor.rowad.com/",
     date: "Jul 2024",
     category: "Company Website",
   },
@@ -504,7 +509,7 @@ export const projects = [
     title: "URL Phishing Detection Using LLaMA-2",
     description:
       "A URL phishing detection model built on Meta AI's LLaMA-2 large language model, identifying malicious links disguised as legitimate websites.",
-    image: "/img/projects/live/phishing.webp",
+    image: "/img/projects/phishing.webp",
     tags: ["Python", "LLaMA-2", "Machine Learning", "Jupyter"],
     github:
       "https://github.com/SamyShaawat/URL-Phishing-Detection-Using-LLaMA-2",
@@ -517,8 +522,7 @@ export const projects = [
     title: "Network Analysis of the Egyptian Reddit Community",
     description:
       "Analyzes the network structure and dynamics of Reddit users who follow Egyptian subreddits, using a network built from 23,185 usernames and 105 subreddits.",
-    image:
-      "/img/projects/live/network.webp",
+    image: "/img/projects/network.webp",
     tags: ["Python", "Network Analysis", "Data Science", "Jupyter"],
     github:
       "https://github.com/SamyShaawat/Network-Analysis-of-the-Egyptian-Reddit-Community",
@@ -531,7 +535,8 @@ export const projects = [
     title: "Saraha - Anonymous Messaging",
     description:
       "An anonymous messaging platform for honest feedback and private communication. Full-stack Nx monorepo with NestJS, React, Prisma and PostgreSQL.",
-    image: "/img/projects/live/saraha.webp",
+    image: "/img/projects/saraha.webp",
+    still: "/img/projects/saraha-still.webp",
     tags: ["NestJS", "React JS", "Prisma", "PostgreSQL", "Nx"],
     github: "https://github.com/SamyShaawat/Saraha",
     webapp: "",
@@ -543,9 +548,10 @@ export const projects = [
     title: "Intertek Group Website",
     description:
       "Website for Intertek Group, built in an Nx workspace with TypeScript.",
-    image: "/img/projects/live/Intertek.webp",
+    image: "/img/projects/intertek.webp",
+    still: "/img/projects/intertek-still.webp",
     tags: ["TypeScript", "Nx", "React JS"],
-    github: "https://github.com/SamyShaawat/Intertek",
+    github: "", // private repo
     webapp: "https://intertekgroup.org/",
     date: "Jun 2026",
     category: "Company Website",
@@ -555,9 +561,10 @@ export const projects = [
     title: "Rowad for Software Development",
     description:
       "Website for Rowad Tech Company, which offers reliable and secure website hosting, development and deployment of responsive websites, and digital marketing strategies.",
-    image: "/img/projects/live/rowad.webp",
+    image: "/img/projects/rowad.webp",
+    still: "/img/projects/rowad-still.webp",
     tags: ["TypeScript", "Web Development"],
-    github: "https://github.com/SamyShaawat/rowad-for-software-development",
+    github: "", // private repo
     webapp: "https://rowad.com/",
     date: "Jun 2024",
     category: "Company Website",
@@ -567,7 +574,7 @@ export const projects = [
     title: "ClassCraft - Education Management",
     description:
       "An Odoo module for schools and training centers, covering enrollment to graduation in one place. Built from practice tasks written like real client requests.",
-    image: "/img/projects/classcraft.png",
+    image: "/img/projects/classcraft.webp",
     tags: ["Odoo", "Python", "XML", "OOP"],
     github: "https://github.com/SamyShaawat/classcraft",
     webapp: "",
@@ -579,7 +586,7 @@ export const projects = [
     title: "CarePulse - Clinic Management",
     description:
       "An Odoo module for clinics and hospitals, from patient to payment. Built from practice tasks written like real client requests.",
-    image: "/img/projects/carepulse.png",
+    image: "/img/projects/carepulse.webp",
     tags: ["Odoo", "Python", "XML", "OOP"],
     github: "https://github.com/SamyShaawat/carepulse",
     webapp: "",
@@ -591,7 +598,7 @@ export const projects = [
     title: "KeyNest - Real Estate Management",
     description:
       "An Odoo module for real estate agencies, from listing to closed deal. Built from practice tasks written like real client requests.",
-    image: "/img/projects/keynest.png",
+    image: "/img/projects/keynest.webp",
     tags: ["Odoo", "Python", "XML", "OOP"],
     github: "https://github.com/SamyShaawat/keynest",
     webapp: "",
@@ -602,7 +609,8 @@ export const projects = [
     id: 15,
     title: "Optical Shop Management System",
     description: "An optical shop management system built with Python.",
-    image: "/img/projects/live/optical.webp",
+    image: "/img/projects/optical.webp",
+    still: "/img/projects/optical-still.webp",
     tags: ["Python"],
     github: "https://github.com/SamyShaawat/Optical-Shop-Management-System",
     webapp: "",
@@ -614,12 +622,156 @@ export const projects = [
     title: "Pharmacy Management System",
     description:
       "A pharmacy management system built with Python and a Tkinter GUI.",
-    image: "/img/projects/live/pharmacy.webp",
+    image: "/img/projects/pharmacy.webp",
+    still: "/img/projects/pharmacy-still.webp",
     tags: ["Python", "Tkinter"],
     github: "https://github.com/SamyShaawat/Pharmacy-Management-System",
     webapp: "",
     date: "Dec 2022",
     category: "Desktop App",
+  },
+  {
+    id: 17,
+    title: "Preview Mode for Odoo",
+    description:
+      "See what a button click will do before it does it: an Odoo popup showing what is created, changed or deleted, and where. Nothing is saved until you run it.",
+    image: "/img/projects/preview-mode.webp",
+    still: "/img/projects/preview-mode-still.webp",
+    tags: ["Odoo", "Python", "JavaScript", "XML"],
+    github: "https://github.com/SamyShaawat/preview_mode",
+    webapp: "",
+    date: "Nov 2026",
+    category: "Odoo Modules",
+  },
+  {
+    id: 18,
+    title: "Engineering Audit Skill",
+    description:
+      "A skill for AI coding agents that maps a codebase, checks only the engineering fundamentals it needs, from 35 items covering 107 topics, and turns each gap into its own pull request.",
+    image: "/img/projects/engineering-audit.webp",
+    still: "/img/projects/engineering-audit-still.webp",
+    tags: ["AI Agents", "Claude Code", "Python"],
+    github: "https://github.com/SamyShaawat/engineering-audit-skill",
+    webapp: "",
+    date: "Dec 2026",
+    category: "AI Tools",
+  },
+  {
+    id: 19,
+    title: "Al Masry Office",
+    description:
+      "Website for Al Masry Office for Industrial Services in Alexandria, covering hydraulic, pneumatic and sealing systems.",
+    image: "/img/projects/almasry.webp",
+    still: "/img/projects/almasry-still.webp",
+    tags: ["HTML", "CSS", "JavaScript"],
+    github: "", // private repo
+    webapp: "https://almasry-office.com/",
+    date: "Dec 2026",
+    category: "Company Website",
+  },
+  {
+    id: 20,
+    title: "Portfolio",
+    description:
+      "This website. A responsive portfolio built with React and TypeScript, deployed automatically with GitHub Actions.",
+    image: "/img/projects/portfolio.webp",
+    still: "/img/projects/portfolio-still.webp",
+    tags: ["React JS", "TypeScript", "Tailwind CSS", "Vite"],
+    github: "https://github.com/SamyShaawat/portfolio",
+    webapp: "https://samy.rowad.com/",
+    date: "Jul 2024",
+    category: "Web App",
+  },
+  {
+    id: 21,
+    title: "Job Search App",
+    description:
+      "Lets users search for jobs in their field, with company profiles, applications, authentication and real-time chat. Built with Node.js, Express, MongoDB, GraphQL and Socket.io.",
+    image: "/img/projects/jobsearch.webp",
+    still: "/img/projects/jobsearch-still.webp",
+    tags: ["Node Js", "Express", "MongoDB", "GraphQL", "React JS"],
+    github: "https://github.com/SamyShaawat/JobSearchApp",
+    webapp: "",
+    date: "Feb 2025",
+    category: "Web App",
+  },
+  {
+    id: 22,
+    title: "Real Estate Marketplace",
+    description:
+      "A marketplace for listing properties for sale or rent, with email and Google sign-in, user profiles and image uploads.",
+    image: "/img/projects/realestate.webp",
+    still: "/img/projects/realestate-still.webp",
+    tags: ["React JS", "Redux", "Node Js", "MongoDB", "Firebase"],
+    github: "https://github.com/SamyShaawat/Real-Estate-Market-Place",
+    webapp: "",
+    date: "Jan 2024",
+    category: "Web App",
+  },
+  {
+    id: 23,
+    title: "Toys Shop",
+    description:
+      "An e-commerce store for toys with sign-up and login, search, brand and price filters, product details and a shopping cart.",
+    image: "/img/projects/toys.webp",
+    still: "/img/projects/toys-still.webp",
+    tags: ["React JS", "Node Js", "Express", "MySQL"],
+    github: "https://github.com/SamyShaawat/Toys-Shop-Website",
+    webapp: "",
+    date: "Jan 2023",
+    category: "Web App",
+  },
+  {
+    id: 24,
+    title: "Calculator",
+    description:
+      "A desktop calculator built with Python and Tkinter, with keyboard support plus square and square root.",
+    image: "/img/projects/calculator.webp",
+    still: "/img/projects/calculator-still.webp",
+    tags: ["Python", "Tkinter"],
+    github: "https://github.com/SamyShaawat/Calculator-GUI-Tkinter",
+    webapp: "",
+    date: "Jun 2023",
+    category: "Desktop App",
+  },
+  {
+    id: 25,
+    title: "Banking System",
+    description:
+      "Bank account management in Python, with several account types, deposits, withdrawals, transfers and error handling.",
+    image: "/img/projects/banking.webp",
+    still: "/img/projects/banking-still.webp",
+    tags: ["Python", "OOP"],
+    github: "https://github.com/SamyShaawat/Banking-System",
+    webapp: "",
+    date: "Jun 2024",
+    category: "Learning",
+  },
+  {
+    id: 26,
+    title: "LeetCode Answers",
+    description:
+      "My solutions to LeetCode problems, including the daily questions, written in Python.",
+    image: "/img/projects/leetcode.webp",
+    still: "/img/projects/leetcode-still.webp",
+    tags: ["Python", "Algorithms", "Data Structures"],
+    github: "https://github.com/SamyShaawat/LeetCode-Answers",
+    webapp: "",
+    date: "Dec 2023",
+    category: "Learning",
+  },
+  {
+    id: 27,
+    title: "Route Node.js Training",
+    description:
+      "Practices, tasks, assignments and projects from the Node.js track at Route.",
+    image: "/img/projects/route-training.webp",
+    still: "/img/projects/route-training-still.webp",
+    tags: ["Node Js", "JavaScript"],
+    github: "https://github.com/SamyShaawat/Route-Node.js-Training",
+    webapp: "",
+    date: "Dec 2024",
+    category: "Learning",
   },
 ];
 
@@ -647,11 +799,11 @@ export const publications = [
     github:
       "https://github.com/SamyShaawat/Network-Analysis-of-the-Egyptian-Reddit-Community",
     authors: [
-      { name: "Samy Shaawat", image: "/img/authors/samy.jpg", link: "https://www.linkedin.com/in/samyshaawat/" },
-      { name: "Mina Thabet", image: "/img/authors/mina.jpg", link: "https://www.linkedin.com/in/mina-thabet-0b325b200/" },
-      { name: "Adham Hammad", image: "/img/authors/adham.jpg", link: "https://www.linkedin.com/in/adhamhammad/" },
-      { name: "Kareem Farhat", image: "/img/authors/kareem.jpg", link: "https://www.linkedin.com/in/kareem-farhat-23640b207/" },
-      { name: "Walid Gomaa", image: "/img/authors/walid.jpg", link: "https://www.linkedin.com/in/walid-gomaa-40a45926/" },
+      { name: "Samy Shaawat", image: "/img/authors/samy.webp", link: "https://www.linkedin.com/in/samyshaawat/" },
+      { name: "Mina Thabet", image: "/img/authors/mina.webp", link: "https://www.linkedin.com/in/mina-thabet-0b325b200/" },
+      { name: "Adham Hammad", image: "/img/authors/adham.webp", link: "https://www.linkedin.com/in/adhamhammad/" },
+      { name: "Kareem Farhat", image: "/img/authors/kareem.webp", link: "https://www.linkedin.com/in/kareem-farhat-23640b207/" },
+      { name: "Walid Gomaa", image: "/img/authors/walid.webp", link: "https://www.linkedin.com/in/walid-gomaa-40a45926/" },
     ],
   },
 ];

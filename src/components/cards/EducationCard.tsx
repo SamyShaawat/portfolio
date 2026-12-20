@@ -1,5 +1,6 @@
 import React from "react";
 import { VerticalTimelineElement } from "react-vertical-timeline-component";
+import LazyImage from "../LazyImage.tsx";
 
 interface Education {
   school: string;
@@ -18,7 +19,7 @@ const EducationCard: React.FC<EducationCardProps> = ({ education }) => {
   return (
     <VerticalTimelineElement
       icon={
-        <img loading="lazy" decoding="async"
+        <LazyImage
           width="100%"
           height="100%"
           alt={`${education.school} logo`}
@@ -44,7 +45,7 @@ const EducationCard: React.FC<EducationCardProps> = ({ education }) => {
     >
       {/* Top Section */}
       <div className="flex gap-3 w-full">
-        <img loading="lazy" decoding="async"
+        <LazyImage
           src={education.img}
           alt={`${education.school} logo`}
           className="h-[50px] sm:h-[40px] rounded-[10px] mt-1"

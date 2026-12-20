@@ -1,4 +1,5 @@
 import { publications, googleScholar } from "../../data/constants";
+import LazyImage from "../LazyImage.tsx";
 
 const Research = () => (
   <section
@@ -45,7 +46,7 @@ const Research = () => (
                   .split(" ")
                   .map((w) => w[0])
                   .join("")}
-                <img loading="lazy" decoding="async"
+                <LazyImage
                   src={a.image}
                   alt={a.name}
                   className="absolute inset-0 w-full h-full object-cover"
