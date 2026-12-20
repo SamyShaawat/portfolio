@@ -670,19 +670,6 @@ export const projects = [
     category: "Company Website",
   },
   {
-    id: 20,
-    title: "Portfolio",
-    description:
-      "This website. A responsive portfolio built with React and TypeScript, deployed automatically with GitHub Actions.",
-    image: "/img/projects/portfolio.webp",
-    still: "/img/projects/portfolio-still.webp",
-    tags: ["React JS", "TypeScript", "Tailwind CSS", "Vite"],
-    github: "https://github.com/SamyShaawat/portfolio",
-    webapp: "https://samy.rowad.com/",
-    date: "Jul 2024",
-    category: "Web App",
-  },
-  {
     id: 21,
     title: "Job Search App",
     description:
@@ -733,45 +720,6 @@ export const projects = [
     webapp: "",
     date: "Jun 2023",
     category: "Desktop App",
-  },
-  {
-    id: 25,
-    title: "Banking System",
-    description:
-      "Bank account management in Python, with several account types, deposits, withdrawals, transfers and error handling.",
-    image: "/img/projects/banking.webp",
-    still: "/img/projects/banking-still.webp",
-    tags: ["Python", "OOP"],
-    github: "https://github.com/SamyShaawat/Banking-System",
-    webapp: "",
-    date: "Jun 2024",
-    category: "Learning",
-  },
-  {
-    id: 26,
-    title: "LeetCode Answers",
-    description:
-      "My solutions to LeetCode problems, including the daily questions, written in Python.",
-    image: "/img/projects/leetcode.webp",
-    still: "/img/projects/leetcode-still.webp",
-    tags: ["Python", "Algorithms", "Data Structures"],
-    github: "https://github.com/SamyShaawat/LeetCode-Answers",
-    webapp: "",
-    date: "Dec 2023",
-    category: "Learning",
-  },
-  {
-    id: 27,
-    title: "Route Node.js Training",
-    description:
-      "Practices, tasks, assignments and projects from the Node.js track at Route.",
-    image: "/img/projects/route-training.webp",
-    still: "/img/projects/route-training-still.webp",
-    tags: ["Node Js", "JavaScript"],
-    github: "https://github.com/SamyShaawat/Route-Node.js-Training",
-    webapp: "",
-    date: "Dec 2024",
-    category: "Learning",
   },
 ];
 
