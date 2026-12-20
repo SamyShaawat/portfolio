@@ -639,6 +639,7 @@ export const projects = [
     still: "/img/projects/preview-mode-still.webp",
     tags: ["Odoo", "Python", "JavaScript", "XML"],
     github: "https://github.com/SamyShaawat/preview_mode",
+    store: "https://apps.odoo.com/apps/modules/20.0/preview_mode",
     webapp: "",
     date: "Nov 2026",
     category: "Odoo Modules",
