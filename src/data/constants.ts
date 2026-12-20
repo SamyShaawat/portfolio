@@ -657,6 +657,19 @@ export const projects = [
     category: "AI Tools",
   },
   {
+    id: 28,
+    title: "International Maritime Group (IMG)",
+    description:
+      "Website for International Maritime Group, a one-stop platform for technical marine services. Rebuilt from WordPress as a fast Next.js site that installs as an app and has an offline page.",
+    image: "/img/projects/img.webp",
+    still: "/img/projects/img-still.webp",
+    tags: ["Next.js", "React JS", "TypeScript", "Tailwind CSS", "Nx"],
+    github: "", // private repo
+    webapp: "https://img-ca.rowad.com/",
+    date: "Dec 2026",
+    category: "Company Website",
+  },
+  {
     id: 19,
     title: "Al Masry Office",
     description:
